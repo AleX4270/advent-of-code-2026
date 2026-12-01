@@ -25,7 +25,7 @@ To run a solution, put your own input in `input/dayXX.txt`.
 
 | Day | Part 1 | Part 2 |
 |-----|:------:|:------:|
-| 01  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
+| 01  |:star:|:star:|
 | 02  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
 | 03  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
 | 04  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
