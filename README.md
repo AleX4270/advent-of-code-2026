@@ -30,7 +30,7 @@ To run a solution, put your own input in `input/dayXX.txt`.
 | 03  |:star:|:star:|
 | 04  |:star:|:star:|
 | 05  |:star:|:star:|
-| 06  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
+| 06  |:star:|:negative_squared_cross_mark:|
 | 07  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
 | 08  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
 | 09  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
