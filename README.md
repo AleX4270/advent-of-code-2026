@@ -32,7 +32,7 @@ To run a solution, put your own input in `input/dayXX.txt`.
 | 05  |:star:|:star:|
 | 06  |:star:|:negative_squared_cross_mark:|
 | 07  |:star:|:negative_squared_cross_mark:|
-| 08  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
+| 08  |:star:|:negative_squared_cross_mark:|
 | 09  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
 | 10  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
 | 11  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
