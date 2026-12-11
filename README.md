@@ -35,5 +35,5 @@ To run a solution, put your own input in `input/dayXX.txt`.
 | 08  |:star:|:negative_squared_cross_mark:|
 | 09  |:star:|:negative_squared_cross_mark:|
 | 10  |:star:|:negative_squared_cross_mark:|
-| 11  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
+| 11  |:star:|:negative_squared_cross_mark:|
 | 12  |:negative_squared_cross_mark:|:negative_squared_cross_mark:|
